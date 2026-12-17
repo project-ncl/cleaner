@@ -68,7 +68,7 @@
 
     <pnc.version>4.0.0</pnc.version>
     <pnc-api.version>4.0.1</pnc-api.version>
-    <pnc-common.version>4.0.0</pnc-common.version>
+    <pnc-common.version>4.0.1</pnc-common.version>
 
     <surefire-plugin.version>3.6.1</surefire-plugin.version>
     <quarkus.version>3.40.2</quarkus.version>
