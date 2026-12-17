@@ -67,7 +67,7 @@
     <indy.version>3.4.5</indy.version>
 
     <pnc.version>4.0.0</pnc.version>
-    <pnc-api.version>4.0.1</pnc-api.version>
+    <pnc-api.version>4.0.2</pnc-api.version>
     <pnc-common.version>4.0.1</pnc-common.version>
 
     <surefire-plugin.version>3.6.1</surefire-plugin.version>
